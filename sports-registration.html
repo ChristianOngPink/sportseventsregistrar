@@ -8,7 +8,7 @@
 body 
 {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
     background-color:#f4f6f8;
     
 } 
@@ -35,7 +35,7 @@ body
 h1 
 {
     text-align: center;
-    color: #000000;
+    color: #03302b;
 }
 
 table 
@@ -53,7 +53,7 @@ th, td
 
 th 
 {
-    background-color: #daedfa;
+    background-color: #dafaf5;
 }
 
 label 
@@ -179,29 +179,29 @@ function validateForm(event)
 
 <tr>
     <td>Soccer</td>
-    <td>2026-03-10</td>
-    <td>08:00</td>
+    <td>2026/03/10</td>
+    <td>08:00AM</td>
     <td>Stadium A</td>
 </tr>
 
 <tr>
     <td>Basketball</td>
-    <td>2026-03-12</td>
-    <td>10:00</td>
+    <td>2026/03/12</td>
+    <td>10:00AM</td>
     <td>Arena B</td>
 </tr>
 
 <tr>
     <td>Swimming</td>
-    <td>2026-03-15</td>
-    <td>09:00</td>
+    <td>2026/03/15</td>
+    <td>09:00PM</td>
     <td>Pool C</td>
 </tr>
 
 <tr>
     <td>Tennis</td>
-    <td>2026-03-18</td>
-    <td>07:30</td>
+    <td>2026/03/18</td>
+    <td>07:30PM</td>
     <td>Court D</td>
 </tr>
 
@@ -211,10 +211,10 @@ function validateForm(event)
 
 <form method="post" onsubmit="validateForm(event)">
 
-<label>Full Name (required)</label>
+<label>Full Name* (required)</label>
 <input type="text" id="name" required>
 
-<label>Email (required)</label>
+<label>Email* (required)</label>
 <input type="email" id="email" required>
 
 <label>Password</label>
